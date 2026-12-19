@@ -1350,7 +1350,7 @@ Permaculture Principles for Beginners: 12 Decision Tools
 Turn David Holmgren's twelve design principles into simple questions for better garden, home and community decisions
 ```
 
-### Description (269 words)
+### Description (283 words)
 
 ```text
 This course contains the use of artificial intelligence.
@@ -1360,6 +1360,8 @@ Permaculture is a way of designing homes, gardens and communities so they meet p
 Instead of working through the principles in numbered order, you'll learn them in the order you actually need them when you make a decision. Module 1 teaches you to look before you change anything. Module 2 shows you what you already have to work with. Module 3 helps you connect the pieces so they support each other. Module 4 gets you started small, with an early payoff and a way to tell whether it's working. Module 5 brings everything together, shows you what to do when two principles disagree, and gives you a one-page decision card with all twelve principles turned into questions.
 
 Every module ends with a hands-on "Try this" field activity that you complete at your own place, and a five-question quiz built from short, realistic scenarios. You don't need land, money or experience: a balcony, a rental backyard, a shared garden plot or even your kitchen is enough. By the end, you'll have a page of real notes about a real place, and a simple habit for making better decisions about it.
+
+The course content is distilled and rewritten for beginners from the Understory permaculture course.
 ```
 
 ### What learners will learn
