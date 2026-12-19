@@ -16,7 +16,7 @@ This is the complete script for a beginner video course that teaches the ideas i
 
 | ID | Type | Title | Transcript | ≈ min |
 | --- | --- | --- | --- | --- |
-| WELCOME | Welcome lesson | Start here — twelve principles you can actually use | 8 blocks · 499 words | 3.3 |
+| WELCOME | Welcome lesson | Start here — twelve principles you can actually use | 8 blocks · 513 words | 3.4 |
 | M1-L1 | Lesson | The ethics filter — three questions before any decision | 15 blocks · 767 words | 5.1 |
 | M1-L2 | Lesson | Observe and interact — the twenty-minute sit | 16 blocks · 739 words | 4.9 |
 | M1-L3 | Lesson | Design from patterns to details — zoom out first | 16 blocks · 760 words | 5.1 |
@@ -43,7 +43,7 @@ This is the complete script for a beginner video course that teaches the ideas i
 | M5-FA | Field activity | Try this — run one real decision through the decision card | 11 blocks · 581 words | 3.9 |
 | M5-QUIZ | Quiz | Module 5 quiz — Decide, and keep deciding | 5 questions | — |
 
-**Total spoken content:** 21 transcripts, 14,654 words, about 98 minutes.
+**Total spoken content:** 21 transcripts, 14,668 words, about 98 minutes.
 
 ---
 
@@ -74,7 +74,7 @@ Welcome: Start here — twelve principles you can actually use
 
 7. Before you start, pick one real place you'll make a decision about, and keep it in mind for the whole course. It could be a yard, a balcony, a few pots by the door, a community garden plot, or a corner of your home. A notebook helps too, because the most useful thing you'll make in this course is a page of notes about a place you actually have.
 
-8. One last thing before we begin. The twelve principles and their proverbs are David Holmgren's, and the three ethics you'll meet in the first lesson come from the founding work of Bill Mollison and David Holmgren. Let's start where every good design starts: with three questions to ask before any decision.
+8. One last thing before we begin: the twelve principles and their proverbs are David Holmgren's, and the three ethics you'll meet in the first lesson come from the founding work of Bill Mollison and David Holmgren. The lessons themselves are distilled and rewritten for beginners from the Understory permaculture course. Let's start where every good design starts: with three questions to ask before any decision.
 ```
 
 ---
