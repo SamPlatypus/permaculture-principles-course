@@ -30,6 +30,7 @@ content/course.js                single source of truth for all course content
 content/course.json              the same content as JSON (generated)
 content/markdown/                readable Markdown, one file per module + the decision card (generated)
 scripts/export.mjs               checks the content and regenerates the JSON and Markdown
+video-course/course-script.md    a video-course script of the same ideas: transcripts, quizzes, landing page
 .github/workflows/pages.yml      publishes the site to GitHub Pages on every push to main
 ```
 
